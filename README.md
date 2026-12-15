@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
 | **Name:** | | **Reg. No.:** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+|Sri Varshini A|-26007754--|---|---|
+| **Date:** |15.12.2026 | **Batch / Section:** |CSE |
 
 ---
 
@@ -56,7 +56,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+*[ Insert the circuit diagram here ]*<img width="1126" height="1350" alt="image" src="https://github.com/user-attachments/assets/36d1c5c7-3404-4014-ac2f-91219ae026fc" /><img width="1107" height="1489" alt="image" src="https://github.com/user-attachments/assets/5ac39a7d-ffa3-4f53-9107-a2d96ee5ed32" />
+
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -66,13 +68,15 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+*[ Paste the Virtual Lab OCC simulation screenshot here ]*<img width="879" height="1600" alt="image" src="https://github.com/user-attachments/assets/76d1ef11-e7a0-4134-be43-9150704ddb26" />
+
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+*[ Paste the Virtual Lab load test simulation screenshot here ]*<img width="1029" height="1501" alt="image" src="https://github.com/user-attachments/assets/84dc3fff-6c06-40bf-9aaa-a9a6b729eb88" />
+
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -114,13 +118,15 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+*[ Paste / draw the OCC graph here ]*<img width="959" height="1599" alt="image" src="https://github.com/user-attachments/assets/027804a7-9647-4885-b51c-fd7c0562076b" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+*[ Paste / draw the load characteristics graph here ]*<img width="914" height="1600" alt="image" src="https://github.com/user-attachments/assets/1b8719eb-d266-482f-8106-311170492482" />
+
 
 **Figure 5:** Load characteristics
 
